@@ -9,8 +9,8 @@
   <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Google Fonts: Inter -->
-   <link rel="shortcut icon" href="pic/favicon.ico">	
-   <link rel="apple-touch-icon" href="pic/apple-touch-icon.png">
+  <link rel="shortcut icon" href="pic/favicon.ico">
+  <link rel="apple-touch-icon" href="pic/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -69,42 +69,42 @@
     }
   </style>
 </head>
-<body class="facility-bg min-h-screen text-slate-900 font-sans antialiased flex items-center justify-center p-4 sm:p-6 lg:p-10 relative">
+<body class="facility-bg min-h-screen text-white font-sans antialiased flex items-center justify-center p-4 sm:p-6 lg:p-10 relative">
 
   <!-- Main Card Container -->
   <main class="relative z-10 w-full max-w-2xl">
-    <!-- Frosted-glass / semi-transparent white surface -->
-    <div class="bg-white/90 backdrop-blur-md rounded-2xl shadow-xl border border-white/50 overflow-hidden">
+    <!-- Clear card surface with crisp border and text legibility -->
+    <div class="bg-slate-950/35 backdrop-blur-sm rounded-2xl border border-white/25 overflow-hidden shadow-xl">
 
       <!-- Card Header -->
-      <header class="px-6 pt-8 pb-6 sm:px-10 sm:pt-10 border-b border-slate-200/70 bg-white/40">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50/90 text-indigo-700 text-xs font-medium mb-4 border border-indigo-100/80">
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo-600" aria-hidden="true"></span>
+      <header class="px-6 pt-8 pb-6 sm:px-10 sm:pt-10 border-b border-white/20 bg-transparent">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/35 text-indigo-200 text-xs font-medium mb-4 border border-white/25">
+          <span class="w-1.5 h-1.5 rounded-full bg-indigo-400" aria-hidden="true"></span>
           <script>
-          const now = new Date();
-          const daysOfWeek = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-          const dayName = daysOfWeek[now.getDay()];
-          const months = [
-            "January", "February", "March", "April", "May", "June",
-            "July", "August", "September", "October", "November", "December"
-          ];
-          const monthName = months[now.getMonth()];
-          const day = now.getDate();
-          const year = now.getFullYear();
+            const now = new Date();
+            const daysOfWeek = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+            const dayName = daysOfWeek[now.getDay()];
+            const months = [
+              "January", "February", "March", "April", "May", "June",
+              "July", "August", "September", "October", "November", "December"
+            ];
+            const monthName = months[now.getMonth()];
+            const day = now.getDate();
+            const year = now.getFullYear();
 
-          document.write(dayName + ", " + monthName + " " + day + ", " + year + ".");
-        </script>
+            document.write(dayName + ", " + monthName + " " + day + ", " + year + ".");
+          </script>
         </div>
-        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">
           Get in Touch
         </h1>
-        <p class="mt-2 text-sm sm:text-base text-slate-600">
+        <p class="mt-2 text-sm sm:text-base text-slate-100">
           If you have any questions, please fill out the form below, and Miguel E. Pérez Velázquez will get in touch with you.
         </p>
       </header>
 
       <!-- Form View -->
-      <section id="form-section" class="px-6 py-6 sm:px-10 sm:py-8">
+      <section id="form-section" class="px-6 py-6 sm:px-10 sm:py-8 bg-transparent">
         <form
           id="contact-form"
           action="https://formspree.io/f/xjyravyj"
@@ -117,8 +117,8 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <!-- Full Name -->
             <div>
-              <label for="fullName" class="block text-sm font-medium text-slate-700 mb-1.5">
-                Full Name <span class="text-rose-600" aria-hidden="true">*</span>
+              <label for="fullName" class="block text-sm font-medium text-white mb-1.5">
+                Full Name <span class="text-rose-400" aria-hidden="true">*</span>
               </label>
               <input
                 type="text"
@@ -128,15 +128,15 @@
                 required
                 placeholder="Name"
                 aria-describedby="fullName-error"
-                class="w-full rounded-xl border border-slate-300 bg-white/95 px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/15"
+                class="w-full rounded-xl border border-white/35 bg-slate-950/65 px-4 py-2.5 text-sm text-white placeholder:text-slate-300/70 transition focus:border-indigo-400 focus:outline-none focus:ring-4 focus:ring-indigo-400/25"
               />
-              <p id="fullName-error" class="mt-1.5 text-xs text-rose-600 font-medium hidden" role="alert"></p>
+              <p id="fullName-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
             </div>
 
             <!-- Email Address -->
             <div>
-              <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">
-                Email Address <span class="text-rose-600" aria-hidden="true">*</span>
+              <label for="email" class="block text-sm font-medium text-white mb-1.5">
+                Email Address <span class="text-rose-400" aria-hidden="true">*</span>
               </label>
               <input
                 type="email"
@@ -146,9 +146,9 @@
                 required
                 placeholder="email@example.com"
                 aria-describedby="email-error"
-                class="w-full rounded-xl border border-slate-300 bg-white/95 px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/15"
+                class="w-full rounded-xl border border-white/35 bg-slate-950/65 px-4 py-2.5 text-sm text-white placeholder:text-slate-300/70 transition focus:border-indigo-400 focus:outline-none focus:ring-4 focus:ring-indigo-400/25"
               />
-              <p id="email-error" class="mt-1.5 text-xs text-rose-600 font-medium hidden" role="alert"></p>
+              <p id="email-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
             </div>
           </div>
 
@@ -156,8 +156,8 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <!-- Phone Number -->
             <div>
-              <label for="phone" class="block text-sm font-medium text-slate-700 mb-1.5">
-                Phone Number <span id="phone-badge" class="text-slate-500 font-normal">(optional)</span>
+              <label for="phone" class="block text-sm font-medium text-white mb-1.5">
+                Phone Number <span id="phone-badge" class="text-slate-200 font-normal">(optional)</span>
               </label>
               <input
                 type="tel"
@@ -166,31 +166,31 @@
                 autocomplete="tel"
                 placeholder="+1 (787) 123-4567"
                 aria-describedby="phone-error"
-                class="w-full rounded-xl border border-slate-300 bg-white/95 px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/15"
+                class="w-full rounded-xl border border-white/35 bg-slate-950/65 px-4 py-2.5 text-sm text-white placeholder:text-slate-300/70 transition focus:border-indigo-400 focus:outline-none focus:ring-4 focus:ring-indigo-400/25"
               />
-              <p id="phone-error" class="mt-1.5 text-xs text-rose-600 font-medium hidden" role="alert"></p>
+              <p id="phone-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
             </div>
 
             <!-- Subject / Inquiry Type -->
             <div>
-              <label for="subject" class="block text-sm font-medium text-slate-700 mb-1.5">
+              <label for="subject" class="block text-sm font-medium text-white mb-1.5">
                 Subject / Inquiry Type
               </label>
               <div class="relative">
                 <select
                   id="subject"
                   name="subject"
-                  class="w-full appearance-none rounded-xl border border-slate-300 bg-white/95 px-4 py-2.5 pr-10 text-sm text-slate-900 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/15"
+                  class="w-full appearance-none rounded-xl border border-white/35 bg-slate-950/75 px-4 py-2.5 pr-10 text-sm text-white transition focus:border-indigo-400 focus:outline-none focus:ring-4 focus:ring-indigo-400/25"
                 >
-                  <option value="Follow-up">Follow-up</option>
-                  <option value="Feedback">Feedback</option>
-                  <option value="Interview">Interview</option>
-                  <option value="References">References</option>
-                  <option value="Other">Other</option>
+                  <option value="Follow-up" class="bg-slate-900 text-white">Follow-up</option>
+                  <option value="Feedback" class="bg-slate-900 text-white">Feedback</option>
+                  <option value="Interview" class="bg-slate-900 text-white">Interview</option>
+                  <option value="References" class="bg-slate-900 text-white">References</option>
+                  <option value="Other" class="bg-slate-900 text-white">Other</option>
                 </select>
                 <!-- Custom Dropdown Chevron -->
                 <svg
-                  class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500"
+                  class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-200"
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 20 20"
                   fill="currentColor"
@@ -208,33 +208,33 @@
 
           <!-- Preferred Contact Method (Radio Buttons) -->
           <fieldset>
-            <legend class="block text-sm font-medium text-slate-700 mb-2">
+            <legend class="block text-sm font-medium text-white mb-2">
               Preferred Contact Method
             </legend>
             <div class="grid grid-cols-2 gap-3">
               <label
-                class="flex items-center gap-3 rounded-xl border border-slate-200 bg-white/80 px-4 py-3 cursor-pointer transition hover:border-slate-300 has-[:checked]:border-indigo-500 has-[:checked]:bg-indigo-50/80"
+                class="flex items-center gap-3 rounded-xl border border-white/30 bg-transparent px-4 py-3 cursor-pointer transition hover:border-white/50 has-[:checked]:border-indigo-400 has-[:checked]:bg-indigo-500/25"
               >
                 <input
                   type="radio"
                   name="contactMethod"
                   value="Email"
                   checked
-                  class="h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500"
+                  class="h-4 w-4 text-indigo-400 border-white/50 bg-transparent focus:ring-indigo-400"
                 />
-                <span class="text-sm font-medium text-slate-800">Email</span>
+                <span class="text-sm font-medium text-white">Email</span>
               </label>
 
               <label
-                class="flex items-center gap-3 rounded-xl border border-slate-200 bg-white/80 px-4 py-3 cursor-pointer transition hover:border-slate-300 has-[:checked]:border-indigo-500 has-[:checked]:bg-indigo-50/80"
+                class="flex items-center gap-3 rounded-xl border border-white/30 bg-transparent px-4 py-3 cursor-pointer transition hover:border-white/50 has-[:checked]:border-indigo-400 has-[:checked]:bg-indigo-500/25"
               >
                 <input
                   type="radio"
                   name="contactMethod"
                   value="Phone"
-                  class="h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500"
+                  class="h-4 w-4 text-indigo-400 border-white/50 bg-transparent focus:ring-indigo-400"
                 />
-                <span class="text-sm font-medium text-slate-800">Phone</span>
+                <span class="text-sm font-medium text-white">Phone</span>
               </label>
             </div>
           </fieldset>
@@ -242,10 +242,10 @@
           <!-- Message Textarea -->
           <div>
             <div class="flex items-center justify-between mb-1.5">
-              <label for="message" class="block text-sm font-medium text-slate-700">
-                Message <span class="text-rose-600" aria-hidden="true">*</span>
+              <label for="message" class="block text-sm font-medium text-white">
+                Message <span class="text-rose-400" aria-hidden="true">*</span>
               </label>
-              <span id="char-count" class="text-xs text-slate-500">0 / 1000</span>
+              <span id="char-count" class="text-xs text-slate-200">0 / 1000</span>
             </div>
             <textarea
               id="message"
@@ -255,37 +255,15 @@
               required
               placeholder="Insert Message..."
               aria-describedby="message-error"
-              class="w-full rounded-xl border border-slate-300 bg-white/95 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 shadow-sm transition resize-y focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/15"
+              class="w-full rounded-xl border border-white/35 bg-slate-950/65 px-4 py-3 text-sm text-white placeholder:text-slate-300/70 transition resize-y focus:border-indigo-400 focus:outline-none focus:ring-4 focus:ring-indigo-400/25"
             ></textarea>
-            <p id="message-error" class="mt-1.5 text-xs text-rose-600 font-medium hidden" role="alert"></p>
-          </div>
-
-          <!-- Terms / Privacy Consent Checkbox -->
-          <div>
-            <label class="flex items-start gap-3 cursor-pointer select-none">
-              <input
-                type="checkbox"
-                id="terms"
-                name="terms"
-                required
-                aria-describedby="terms-error"
-                class="mt-0.5 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
-              />
-              <span class="text-sm text-slate-600 leading-snug">
-                I agree to the
-                <a href="#terms" onclick="event.preventDefault()" class="font-medium text-indigo-600 hover:text-indigo-700 underline underline-offset-2">Terms of Service</a>
-                and
-                <a href="#privacy" onclick="event.preventDefault()" class="font-medium text-indigo-600 hover:text-indigo-700 underline underline-offset-2">Privacy Policy</a>.
-                <span class="text-rose-600" aria-hidden="true">*</span>
-              </span>
-            </label>
-            <p id="terms-error" class="mt-1.5 text-xs text-rose-600 font-medium hidden" role="alert"></p>
+            <p id="message-error" class="mt-1.5 text-xs text-rose-300 font-medium hidden" role="alert"></p>
           </div>
 
           <!-- Submission Error Banner (hidden by default) -->
           <div
             id="form-error-banner"
-            class="hidden rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700"
+            class="hidden rounded-xl border border-rose-400/50 bg-rose-950/80 px-4 py-3 text-sm text-rose-200"
             role="alert"
           ></div>
 
@@ -294,7 +272,7 @@
             <button
               type="submit"
               id="submit-btn"
-              class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-500/30 active:scale-[0.99] disabled:opacity-70 disabled:cursor-not-allowed"
+              class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-400/35 active:scale-[0.99] disabled:opacity-70 disabled:cursor-not-allowed"
             >
               <!-- Spinner (hidden by default) -->
               <svg
@@ -315,28 +293,28 @@
       </section>
 
       <!-- Confirmation / Summary View (hidden initially) -->
-      <section id="confirmation-section" class="hidden px-6 py-8 sm:px-10 sm:py-10 animate-fade-slide">
+      <section id="confirmation-section" class="hidden px-6 py-8 sm:px-10 sm:py-10 animate-fade-slide bg-transparent">
         <div class="text-center mb-6">
-          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-emerald-600 mb-4">
+          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500/25 text-emerald-300 border border-emerald-400/40 mb-4">
             <svg class="h-7 w-7" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
             </svg>
           </div>
-          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Message Sent Successfully</h2>
-          <p class="mt-1.5 text-sm text-slate-600">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Message Sent Successfully</h2>
+          <p class="mt-1.5 text-sm text-slate-100">
             Thank you for reaching out. Here is a summary of your submission:
           </p>
         </div>
 
         <!-- Summary Card -->
-        <dl id="submission-summary" class="rounded-xl bg-white/80 border border-slate-200 divide-y divide-slate-200 text-sm mb-6">
+        <dl id="submission-summary" class="rounded-xl bg-transparent border border-white/25 divide-y divide-white/20 text-sm mb-6">
           <!-- Populated dynamically via JS -->
         </dl>
 
         <button
           type="button"
           id="reset-btn"
-          class="w-full inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 focus:outline-none focus:ring-4 focus:ring-slate-200"
+          class="w-full inline-flex items-center justify-center rounded-xl border border-white/35 bg-transparent px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10 focus:outline-none focus:ring-4 focus:ring-white/20"
         >
           Submit Another Response
         </button>
@@ -345,16 +323,16 @@
     </div>
 
     <!-- Subtle Footer -->
-    <p class="text-center text-xs text-white/90 drop-shadow-sm mt-5">
+    <p class="text-center text-xs text-white/95 drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)] mt-5">
       Copyright &copy; <span id="year"></span>. Curriculum Vitae &bull;
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const yearEl = document.getElementById("year");
-    if (yearEl) {
-      yearEl.textContent = new Date().getFullYear();
-    }
-  });
-</script> Protected with client-side validation &bull; Powered by: <a href="https://mperez2024.github.io/web2logic/" target="_blank"> Web<sup>2</sup>Logic</a>
+      <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          const yearEl = document.getElementById("year");
+          if (yearEl) {
+            yearEl.textContent = new Date().getFullYear();
+          }
+        });
+      </script> Protected with client-side validation &bull; Powered by: <a href="https://mperez2024.github.io/web2logic/" target="_blank" class="underline underline-offset-2 hover:text-white">Web<sup>2</sup>Logic</a>
     </p>
   </main>
 
@@ -373,7 +351,6 @@
       const subjectSelect = document.getElementById('subject');
       const messageInput = document.getElementById('message');
       const charCount = document.getElementById('char-count');
-      const termsInput = document.getElementById('terms');
 
       const submitBtn = document.getElementById('submit-btn');
       const btnSpinner = document.getElementById('btn-spinner');
@@ -400,16 +377,16 @@
           errorEl.classList.remove('hidden');
           input.setAttribute('aria-invalid', 'true');
           if (input.type !== 'checkbox') {
-            input.classList.remove('border-slate-300', 'focus:border-indigo-500', 'focus:ring-indigo-500/15');
-            input.classList.add('border-rose-500', 'focus:border-rose-500', 'focus:ring-rose-500/15');
+            input.classList.remove('border-white/35', 'focus:border-indigo-400', 'focus:ring-indigo-400/25');
+            input.classList.add('border-rose-400', 'focus:border-rose-400', 'focus:ring-rose-400/25');
           }
         } else {
           errorEl.textContent = '';
           errorEl.classList.add('hidden');
           input.removeAttribute('aria-invalid');
           if (input.type !== 'checkbox') {
-            input.classList.remove('border-rose-500', 'focus:border-rose-500', 'focus:ring-rose-500/15');
-            input.classList.add('border-slate-300', 'focus:border-indigo-500', 'focus:ring-indigo-500/15');
+            input.classList.remove('border-rose-400', 'focus:border-rose-400', 'focus:ring-rose-400/25');
+            input.classList.add('border-white/35', 'focus:border-indigo-400', 'focus:ring-indigo-400/25');
           }
         }
       }
@@ -425,11 +402,11 @@
         const method = getContactMethod();
         if (method === 'Phone') {
           phoneBadge.textContent = '*';
-          phoneBadge.className = 'text-rose-600';
+          phoneBadge.className = 'text-rose-400';
           phoneInput.setAttribute('required', 'required');
         } else {
           phoneBadge.textContent = '(optional)';
-          phoneBadge.className = 'text-slate-500 font-normal';
+          phoneBadge.className = 'text-slate-200 font-normal';
           phoneInput.removeAttribute('required');
         }
       }
@@ -495,15 +472,6 @@
         return true;
       }
 
-      function validateTerms() {
-        if (!termsInput.checked) {
-          setError(termsInput, 'terms-error', 'You must agree to the terms and privacy policy to continue.');
-          return false;
-        }
-        setError(termsInput, 'terms-error', '');
-        return true;
-      }
-
       // Real-time validation listeners
       fullNameInput.addEventListener('blur', validateFullName);
       fullNameInput.addEventListener('input', () => {
@@ -525,8 +493,6 @@
         charCount.textContent = `${messageInput.value.length} / 1000`;
         if (messageInput.getAttribute('aria-invalid')) validateMessage();
       });
-
-      termsInput.addEventListener('change', validateTerms);
 
       document.querySelectorAll('input[name="contactMethod"]').forEach((radio) => {
         radio.addEventListener('change', () => {
@@ -551,9 +517,8 @@
         const isEmailValid = validateEmail();
         const isPhoneValid = validatePhone();
         const isMessageValid = validateMessage();
-        const isTermsValid = validateTerms();
 
-        if (!isNameValid || !isEmailValid || !isPhoneValid || !isMessageValid || !isTermsValid) {
+        if (!isNameValid || !isEmailValid || !isPhoneValid || !isMessageValid) {
           const firstInvalid = form.querySelector('[aria-invalid="true"]');
           if (firstInvalid) firstInvalid.focus();
           return;
@@ -600,8 +565,8 @@
             .map(
               (item) => `
               <div class="px-4 py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                <dt class="font-medium text-slate-500">${escapeHtml(item.label)}</dt>
-                <dd class="mt-1 text-slate-900 sm:col-span-2 sm:mt-0 ${item.preserveLines ? 'whitespace-pre-wrap break-words' : ''}">${escapeHtml(item.value)}</dd>
+                <dt class="font-medium text-slate-200">${escapeHtml(item.label)}</dt>
+                <dd class="mt-1 text-white sm:col-span-2 sm:mt-0 ${item.preserveLines ? 'whitespace-pre-wrap break-words' : ''}">${escapeHtml(item.value)}</dd>
               </div>`
             )
             .join('');
@@ -624,7 +589,7 @@
         setFormError('');
         charCount.textContent = '0 / 1000';
         updatePhoneLabel();
-        [fullNameInput, emailInput, phoneInput, messageInput, termsInput].forEach((el) => {
+        [fullNameInput, emailInput, phoneInput, messageInput].forEach((el) => {
           setError(el, `${el.id}-error`, '');
         });
         confirmationSection.classList.add('hidden');
